@@ -1,0 +1,22 @@
+# Dependencias de node
+/node_modules
+
+#Archivos de variables de entorno
+.env
+
+# Archivos de log
+npm-debug.log
+
+# Archivos de producción
+/dist
+
+# Archivos de sistma
+.DS_Store
+Thumbs.db
+
+# Directorio configuracion de IDEs
+.vscode
+
+# Archivos temporales
+*.tmp
+*.temp
